@@ -1,0 +1,8 @@
+mlflow
+langchain
+langchain-huggingface
+torch
+scikit-learn
+scipy
+numpy
+python-dotenv

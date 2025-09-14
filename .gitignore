@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtual environment
+venv/
+env/
+
+# MLflow logs
+mlruns/
+
+# dotenv
+.env
+
+# macOS system files
+.DS_Store
