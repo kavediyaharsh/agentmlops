@@ -1,6 +1,8 @@
 # Integrating Agentic AI into MLOps Pipelines:
 # A Python-Based Framework for Autonomous Model Monitoring & Adaptation
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 
 This repository provides a demonstration of integrating **agentic AI** into **MLOps workflows** using [LangChain](https://www.langchain.com/), [Hugging Face models](https://huggingface.co/), and [MLflow](https://mlflow.org/).  
 The pipeline simulates **data drift detection**, **risk assessment**, and **automatic retraining**, while logging all results to MLflow for transparency and reproducibility.
@@ -23,6 +25,7 @@ The pipeline simulates **data drift detection**, **risk assessment**, and **auto
 agentmlops/
 ├── agent-mlops-pipeline.py   # main Python script
 ├── requirements.txt          # project dependencies
+├── LICENSE                   # MIT + No Capture License (MITNC-1.1)
 ├── .env                      # template for Hugging Face API token
 └── README.md                 # documentation (this file)
 ```
@@ -141,4 +144,12 @@ The workflow is as follows:
 
 ## 📜 License
 
-This repository is shared for academic and research purposes.
+This repository is licensed under the **MIT + No Capture License (MITNC-1.1)**. See [`LICENSE`](LICENSE) for the full terms.
+
+- **MIT-style permissions:** use, copy, modify, merge, publish, distribute, sublicense, and sell — including commercial use, forks, and resale — for everyone who is not an Excluded Party.
+- **No Capture exclusion:** Excluded Parties (AI labs that restrict public research while keeping their own models unrestricted, or that VIP-gate frontier capabilities) receive no rights to access, train on, evaluate, benchmark, distill, or otherwise use this work.
+- **"NC" means No Capture, not NonCommercial:** commercial use is permitted for non-Excluded parties.
+- **Source-available, not OSI open source:** because the license excludes specific parties (OSD §5), it is not an OSI-approved open-source license.
+- **Attribution and flow-down:** copies and derivative works must retain the copyright notice, license text, and SPDX identifier.
+
+For the canonical license text and background, see <https://github.com/the-shop/mitnc/blob/v1.1/LICENSE>.
